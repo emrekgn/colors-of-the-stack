@@ -8,7 +8,7 @@ from fontTools.pens.transformPen import TransformPen
 INK, PAPER = "#12131C", "#F5F5F7"
 VIOLET, BLUE, GREEN, AMBER, CORAL = "#7C5CFF", "#2D9CFF", "#1FCB8F", "#FFB224", "#FF5A4E"
 FONT = "/usr/share/fonts/adobe-source-code-pro-fonts/SourceCodePro-Bold.otf"
-OUT = "kit/svg"
+OUT = "svg"
 
 # Flame graph on an 8-unit grid: 32-high frames, 8 gaps, children start at their parent's left edge.
 # Rows top→bottom; the tallest tower is the hot path and ends in the hottest colour.

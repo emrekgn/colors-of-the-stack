@@ -68,5 +68,5 @@ don't change the size relationship between the symbol and the wordmark in a lock
 - **Tested:** 16 to 256 px size ladder, 16/32/48 px pixel test (the small cut is pixel-sharp), one-colour black and white, greyscale
   (the gaps keep rows separate even where tones are close), squint/blur, mirror and 180° rotation, browser tab, app icon,
   circle avatar and website header mockups (`board/presentation.html`, slides in `board/slides/`).
-- **Rebuild:** `uv run -q --with fonttools python build.py` (one folder up) regenerates `svg/` from the geometry tables.
+- **Rebuild:** `uv run -q --with fonttools python build.py`, run in this folder, regenerates `svg/` from the geometry tables.
 - **Open items:** trademark / reverse-image search before wider use · printer proofs and Pantone if you ever print it.
