@@ -1,0 +1,33 @@
+{
+  "brand": "Colors of the Stack",
+  "tagline": "Exploring the full spectrum of backend engineering, one colorful layer at a time",
+  "brief": "A Substack newsletter on backend engineering: design patterns and deep dives, system design and architecture, cloud and observability, AI infrastructure and streaming. Written by a practising engineer for other engineers.",
+  "adjectives": ["curious", "deep", "colourful", "structured", "hands-on"],
+  "criteria": "Success: reads as backend-native rather than generic tech, owns the word 'Colors', recognisable at 16 px, works on Substack's square/rounded avatar.",
+  "mockups": ["website", "social", "favicon-tab", "app-icon", "sticker", "tshirt"],
+  "nav": ["Deep dives", "System design", "Cloud", "AI infra"],
+  "brand_color": "#7C5CFF",
+  "tile_color": "#12131C",
+  "greyscale": false,
+  "final": true,
+  "concepts": [
+    {
+      "name": "Flame Stack",
+      "symbol": "../svg/cots-symbol.svg",
+      "lockup": "../svg/cots-horizontal.svg",
+      "stacked": "../svg/cots-stacked.svg",
+      "avatar": "../svg/cots-substack-logo.svg",
+      "symbol_on_tile": "../svg/cots-symbol.svg",
+      "symbol_on_dark": "../svg/cots-symbol.svg",
+      "lockup_on_dark": "../svg/cots-horizontal-dark.svg",
+      "stacked_on_dark": "../svg/cots-stacked-dark.svg",
+      "idea": "A flame graph — the call stack, literally in colour.",
+      "rationale": [
+        "An insider reference every backend engineer recognises from profiling and observability",
+        "One colour per row = 'one colourful layer at a time'; the hot path ends in the hottest colour",
+        "Built on an 8-unit grid; the wordmark's baselines sit on the stack's rows, and both lines are exactly 9 monospace characters"
+      ]
+    }
+  ],
+  "recommendation": "Flame Stack — final artwork."
+}

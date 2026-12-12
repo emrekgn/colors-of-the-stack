@@ -1,0 +1,15 @@
+# Local test renders and the generated test sheet (scratch output, regenerated on demand)
+renders/
+preview.html
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
