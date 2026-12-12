@@ -21,7 +21,9 @@
 - **Logo:** upload `substack/colors-of-the-stack-logo-1024.png` (square, 1024×1024). The mark sits at 7/8 scale, so it
   survives both the rounded-square crop and a circular crop.
 - **Wordmark (optional header image):** use `substack/colors-of-the-stack-wordmark-light-bg.png` if your theme background
-  is light, or `…-dark-bg.png` if it is dark. Both are transparent PNGs, 1530×512.
+  is light, or `…-dark-bg.png` if it is dark. Both are transparent PNGs, 1872×512, cropped tight to the artwork because
+  Substack's header adds its own padding. Upload it under Settings → Website → theme editor → Branding → wordmark, and set
+  the background colour in the same editor: Paper `#F5F5F7` or white for the light version, Ink `#12131C` for the dark one.
 
 ## 3. Construction, clear space and minimum size
 - 8-unit grid on a 256 canvas: frames are 32 high, gaps are 8, corner radius is 6. Children always start at their parent's left edge,
